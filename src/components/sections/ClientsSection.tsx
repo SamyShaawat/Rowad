@@ -110,6 +110,7 @@ export function ClientsSection({ locale = 'en' }: { locale?: Locale }) {
                     width={160}
                     height={72}
                     className="max-h-20 w-auto max-w-full object-contain"
+                    loading="lazy"
                   />
                 </div>
                 <p className="mt-5 text-xs font-semibold uppercase tracking-[0.14em] rtl:tracking-normal text-orange-700 dark:text-orange-400">
