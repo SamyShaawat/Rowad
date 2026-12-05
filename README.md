@@ -36,6 +36,16 @@ phone. We want to be known for quality, reliability and a customer-first approac
 The code of the company website: a static Next.js site in English and Arabic (right to left),
 deployed to our own hosting on every merge into `dev` ([how it works](docs/DEPLOY.md)).
 
+Run it locally (Node.js and pnpm):
+
+```bash
+pnpm install
+pnpm dev        # http://localhost:3000
+pnpm build      # static export to build/
+```
+
+The contact form is turned off until a reCAPTCHA key is set.
+
 ## Screenshots
 
 | Home | Services |
