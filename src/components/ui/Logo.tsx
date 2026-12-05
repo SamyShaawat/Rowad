@@ -5,7 +5,7 @@ import { getDictionary, type Locale } from '@/i18n';
 export function LogoMark({ className }: { className?: string }) {
   return (
     <Image
-      src="/images/brand/icon-96.png"
+      src="/images/brand/icon-96.webp"
       alt=""
       width={96}
       height={96}

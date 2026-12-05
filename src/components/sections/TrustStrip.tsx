@@ -34,6 +34,7 @@ function Row({ hidden, locale }: { hidden?: boolean; locale: Locale }) {
               width={120}
               height={64}
               className="max-h-14 w-auto max-w-full object-contain"
+              loading="lazy"
             />
           </Link>
         </li>
